@@ -1,6 +1,8 @@
 # Zyphora Blocks Studio · Visual Python IDE
 
 **Zyphora Blocks** es un entorno de desarrollo visual de escritorio que permite crear programas en **Python 3** mediante bloques conectables. Su objetivo es facilitar la programación, reducir los errores habituales de sintaxis e indentación y generar código Python en tiempo real.
+
+
 Web oficial: 
 zyphorablocks.netlify.app
 ---
